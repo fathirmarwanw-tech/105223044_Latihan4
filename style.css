@@ -1,0 +1,166 @@
+/* ====== RESET & BASE ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #ffffff 0%, #f4f8ff 100%);
+  color: #111;
+}
+
+/* ====== NAVBAR ====== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 8%;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 800;
+}
+.logo span {
+  color: #777;
+}
+
+.navbar nav a {
+  text-decoration: none;
+  color: #333;
+  margin: 0 15px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+.navbar nav a:hover {
+  color: #0077ff;
+}
+
+.contact-btn {
+  background: #111;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+.contact-btn:hover {
+  background: #333;
+}
+
+/* ====== PROFILE SECTION ====== */
+.profile-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 100px 8%;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.profile-text {
+  max-width: 600px;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.profile-text h1 {
+  font-size: 58px;
+  line-height: 1.1;
+  margin-bottom: 15px;
+}
+
+.highlight {
+  color: #111;
+}
+
+.tags {
+  margin-bottom: 25px;
+}
+
+.tag {
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 6px 10px;
+  border-radius: 6px;
+  margin-right: 8px;
+}
+.yellow {
+  background: #ffeb3b;
+}
+.purple {
+  background: #d1c4e9;
+}
+
+.profile-text p {
+  color: #555;
+  font-size: 17px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.email {
+  text-decoration: none;
+  color: #111;
+  font-weight: 600;
+  border-bottom: 2px solid #111;
+  transition: color 0.3s;
+}
+.email:hover {
+  color: #0077ff;
+}
+
+.profile-image img {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 15px;
+  border: 5px solid #fff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  animation: float 3s ease-in-out infinite;
+}
+
+/* ====== CLIENTS SECTION ====== */
+.clients {
+  text-align: center;
+  padding: 60px 8%;
+}
+
+.clients h2 {
+  font-size: 22px;
+  margin-bottom: 25px;
+  color: #222;
+}
+
+.logos {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  opacity: 0.7;
+}
+
+/* ====== ANIMATIONS ====== */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 768px) {
+  .profile-section {
+    flex-direction: column;
+    text-align: center;
+  }
+  .profile-text h1 {
+    font-size: 42px;
+  }
+}
